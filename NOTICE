@@ -1,0 +1,25 @@
+OpenCluely-zh（本仓库，非官方简体中文修改版）
+Copyright 2026 OpenCluely-zh contributors
+
+本仓库是 OpenCluely 的第三方修改版，基于
+TechyCSR/OpenCluely v2.0.8（https://github.com/TechyCSR/OpenCluely），
+Copyright TechyCSR and OpenCluely contributors，以 MIT License 授权
+（许可副本见 LICENSE）。
+
+本仓库包含来自 aliang621z/OpenCluely-CN
+（https://github.com/aliang621z/OpenCluely-CN，v2.0.3-cn.2）的内容。
+该仓库以 Apache License 2.0 授权，相关部分在本仓库中同样以
+Apache License 2.0 分发，许可副本见 LICENCE-APACHE-2.0：
+
+  - src/lib/zh.ts            中文词典与正则规则（原样引入）
+  - src/lib/zh-localize.ts   运行时 DOM 汉化层（原样引入）
+  - src/main.ts              调用 installZh() 的两行接入
+  - src/windows/SettingsDrawer.svelte 指南页 6 条中文整句
+  - src-tauri/tauri.conf.json 窗口标题中文化
+  - 语音参数与简体规范化思路（见 MODIFICATIONS.md）
+
+本地离线语音使用 ferrous-opencc（https://github.com/apoint123/ferrous-opencc），
+Apache License 2.0。
+
+本项目与 OpenCluely 原作者无隶属关系，未获其背书或赞助。
+名称 "OpenCluely" 仅用于指明代码来源（指示性使用），不主张任何商标权。
